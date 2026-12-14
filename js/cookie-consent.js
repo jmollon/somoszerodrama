@@ -143,7 +143,7 @@
     banner.setAttribute('role', 'dialog');
     banner.setAttribute('aria-live', 'polite');
     banner.innerHTML =
-      '<img class="zd-consent__stamp" src="sello-zero-drama-Oat-Cream-256px.png" alt="" width="46" height="46">' +
+      '<img class="zd-consent__stamp" src="sello-zero-drama-oat-cream.svg" alt="" width="46" height="46">' +
       '<span class="zd-consent__eyebrow"></span>' +
       '<p class="zd-consent__title"></p>' +
       '<p class="zd-consent__body"><span class="zd-consent__body-text"></span><a class="zd-consent__more" href="' + privacyHref() + '"></a></p>' +
